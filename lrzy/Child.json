@@ -4,6 +4,33 @@
     "spider": "./jar/dongli-spider.jar",
     "sites": [
         {
+      "key": "kids_tuxiaobei",
+      "name": "🐰 兔小贝儿歌",
+      "type": 3,
+      "api": "https://gh-proxy.org/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+      "style": {
+        "type": "rect",
+        "ratio": 1.597
+      },
+      "changeable": 0,
+      "ext": "https://gh-proxy.org/raw.githubusercontent.com/gaotianliuyun/gao/master/js/%E5%85%94%E5%B0%8F%E8%B4%9D.js"
+    },
+    {
+      "key": "kids_donghua",
+      "name": "🧸 儿童动画",
+      "type": 1,
+      "api": "https://jyzyapi.com/provide/vod/",
+      "categories": [
+        "动漫",
+        "动画片",
+        "中国动漫",
+        "日本动漫",
+        "欧美动漫"
+      ],
+      "searchable": 1,
+      "quickSearch": 1
+    },
+        {
             "key": "guazi",
             "name": "瓜子 | 影视",
             "type": 3,
