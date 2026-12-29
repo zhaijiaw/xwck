@@ -14,7 +14,8 @@
                 "type": "rect",
                 "ratio": 2
             }
-        }, {
+        },
+        {
             "key": "ChildrenAiBeiWa",
             "name": "👼贝贝┃儿歌👼",
             "type": 3,
@@ -25,7 +26,8 @@
                 "type": "rect",
                 "ratio": 2
             }
-        }, {
+        }, 
+        {
             "key": "ChildrenAiTuTu",
             "name": "👼兔兔┃儿歌👼",
             "type": 3,
@@ -36,7 +38,8 @@
                 "type": "rect",
                 "ratio": 2
             }
-        }, {
+        }, 
+        {
             "key": "MusicAiTangDou",
             "name": "💃跳舞┃教学💃",
             "type": 3,
@@ -47,7 +50,8 @@
                 "type": "rect",
                 "ratio": 2
             }
-        }, {
+        }, 
+        {
             "key": "少儿教育",
             "name": "📚少儿┃教育📚",
             "type": 3,
@@ -62,7 +66,6 @@
             "ext": {
                 "json": "https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/3C3AB7A_773_ertong_20250828171550247newMediaImage.txt"
             }
-
         }, {
             "key": "小学课堂",
             "name": "📚小学┃课堂📚",
