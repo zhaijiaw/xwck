@@ -26,60 +26,6 @@
             "jar": "https://v6.gh-proxy.org/https://github.com/xyq254245/xyqonlinerule/blob/main/custom_spider.jar"
         },
         {
-            "key": "guazi",
-            "name": "瓜子 | 影视",
-            "type": 3,
-            "api": "csp_Guazi",
-            "searchable": 1,
-            "changeable": 1,
-            "ext": {}
-        },
-        {
-            "key": "jianpian",
-            "name": "荐片｜P2P",
-            "type": 3,
-            "api": "csp_Jianpian",
-            "searchable": 1,
-            "changeable": 1,
-            "ext": "./config/jianpian.json"
-        },
-        {
-            "key": "Xb6v",
-            "name": "新6V｜磁力",
-            "type": 3,
-            "api": "csp_Xb6v",
-            "searchable": 1,
-            "filterable": 1
-        },
-        {
-            "key": "热播影视",
-            "name": "热播｜影视",
-            "type": 3,
-            "api": "csp_AppRJ",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 0,
-            "ext": {
-                "site": [
-                    "http://v.rbotv.cn"
-                ]
-            }
-        },
-        {
-            "key": "XinHan",
-            "name": "韩剧｜影视",
-            "type": 3,
-            "api": "csp_XinHan",
-            "searchable": 0,
-            "filterable": 1
-        },
-        {
-            "key": "360影视",
-            "name": "六零｜影视",
-            "type": 3,
-            "api": "csp_SP360"
-        },
-        {
             "key": "CNTV",
             "name": "央视｜综合",
             "type": 3,
@@ -173,28 +119,6 @@
                 "type": "rect",
                 "ratio": 1.597
             }
-        },    
-        {
-            "key": "csp_XYQHiker_兔小贝",
-            "name": "小贝｜儿歌",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/refs/heads/main/XYQHiker/%E5%85%94%E5%B0%8F%E8%B4%9D.json",
-            "jar": "https://v6.gh-proxy.org/https://github.com/xyq254245/xyqonlinerule/blob/main/custom_spider.jar"
-        },
-        {
-            "key": "csp_XYQHiker_兔小贝2",
-            "name": "贝贝｜儿歌",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/refs/heads/main/XYQHiker/%E5%85%94%E5%B0%8F%E8%B4%9D2.json",
-            "jar": "https://v6.gh-proxy.org/https://github.com/xyq254245/xyqonlinerule/blob/main/custom_spider.jar"
         },
         {
             "key": "急救教学",
@@ -209,14 +133,6 @@
                 "ratio": 3.8
             },
             "gridview": "0-0-4.1"
-        },
-        {
-            "key": "本地文件",
-            "name": "本地｜文件",
-            "type": 3,
-            "searchable": 0,
-            "changeable": 0,
-            "api": "csp_Local"
         }
     ],
     "lives": [
