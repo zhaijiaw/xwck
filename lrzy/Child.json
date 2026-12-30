@@ -140,6 +140,12 @@
             "name": "电视直播",
             "type": "0",
             "pass": true,
+            "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u"
+        },
+        {
+            "name": "电视直播",
+            "type": "0",
+            "pass": true,
             "url": "http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
             "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
             "logo": "https://epg.112114.xyz/logo/{name}.png"
