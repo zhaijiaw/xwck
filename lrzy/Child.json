@@ -137,7 +137,7 @@
     ],
     "lives": [
         {
-            "name": "电视直播",
+            "name": "央视直播",
             "type": "0",
             "pass": true,
             "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u"
